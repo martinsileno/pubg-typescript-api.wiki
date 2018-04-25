@@ -1,4 +1,3 @@
-# Player
 Corresponding resource: https://documentation.playbattlegrounds.com/en/players.html
 
 ## Fields
