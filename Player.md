@@ -9,4 +9,4 @@ Corresponding resource: https://documentation.playbattlegrounds.com/en/players.h
 - *[static]* **filterById** retrieves and return a list of `Player` from API given a list of IDs
 - *[static]* **filterByName** retrieves and return a list of `Player` from API given a list of Names
 
-All the static methods' first argument is a PubgAPI instance.
+All the static methods' first argument is a [[PubgAPI]] instance.
