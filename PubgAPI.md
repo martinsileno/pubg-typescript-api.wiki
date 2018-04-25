@@ -1,5 +1,3 @@
-# PubgAPI
-
 This object is used to make authenticated requests to PUBG API.
 
 This is **required** as first argument for all static methods that create an instance of an Entity (like Player or Match).
